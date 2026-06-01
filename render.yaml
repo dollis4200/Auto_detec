@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: congobet-bot
+    env: docker
+    plan: starter
+    autoDeploy: true
